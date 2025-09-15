@@ -1,0 +1,25 @@
+# Ignore node_modules, build, and log files
+node_modules/
+dist/
+build/
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore environment files
+.env
+.env.*
+
+# Ignore files larger than 50MB (GitHub's hard limit is 100MB, but 50MB is safer)
+# Note: .gitignore can't filter by size, but you can use Git LFS for large files.
+
+# Git LFS (Large File Storage) - track files by extension
+# Uncomment and edit as needed:
+# *.psd filter=lfs diff=lfs merge=lfs -text
+# *.zip filter=lfs diff=lfs merge=lfs -text
+
+# Ignore personal IDE settings
+.vscode/
+.idea/
